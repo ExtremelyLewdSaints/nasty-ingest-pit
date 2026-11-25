@@ -105,6 +105,6 @@ and counted in the summary (`redaction_errors_copied_raw=`). Writes are atomic a
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT — see [LICENSE](LICENSE).
 
-Copyright (c) 2026 ExtremelyLewdSaints with assistance from [Grok (xAI)](https://x.ai).
+Copyright (c) 2026 ExtremelyLewdSaints with assistance from Grok (xAI).
